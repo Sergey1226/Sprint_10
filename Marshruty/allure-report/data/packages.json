@@ -1,0 +1,281 @@
+{
+  "uid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+  "name" : "packages",
+  "children" : [ {
+    "name" : "tests",
+    "children" : [ {
+      "name" : "test_route_block",
+      "children" : [ {
+        "name" : "TC-02: Блок маршрута отображается для разных адресов",
+        "uid" : "675e27e4915afe85",
+        "parentUid" : "d148b499ebcdab9b2ac6dfebd841ff15",
+        "status" : "passed",
+        "time" : {
+          "start" : 1766898441626,
+          "stop" : 1766898441807,
+          "duration" : 181
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "TC-03: Блок маршрута отображается для одинаковых адресов",
+        "uid" : "21916c7b241565a7",
+        "parentUid" : "d148b499ebcdab9b2ac6dfebd841ff15",
+        "status" : "passed",
+        "time" : {
+          "start" : 1766898450556,
+          "stop" : 1766898450674,
+          "duration" : 118
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "d148b499ebcdab9b2ac6dfebd841ff15"
+    }, {
+      "name" : "test_route_drawing",
+      "children" : [ {
+        "name" : "TC-01: На карте отображаются две точки для разных адресов",
+        "uid" : "8fd352bb03addd0d",
+        "parentUid" : "168d909320e612ffd11ee43960e8b2a8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1766898459456,
+          "stop" : 1766898460054,
+          "duration" : 598
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "168d909320e612ffd11ee43960e8b2a8"
+    }, {
+      "name" : "test_taxi_full_flow",
+      "children" : [ {
+        "name" : "TC-11A: Появление окна ожидания машины",
+        "uid" : "dfaf716f37cb40ed",
+        "parentUid" : "4f15cd95b45296c643a5bede0c9fcd1c",
+        "status" : "passed",
+        "time" : {
+          "start" : 1766898490443,
+          "stop" : 1766898491008,
+          "duration" : 565
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "TC-11B: Окно совершенного заказа после таймера",
+        "uid" : "cdb90fed4dabe25",
+        "parentUid" : "4f15cd95b45296c643a5bede0c9fcd1c",
+        "status" : "passed",
+        "time" : {
+          "start" : 1766898550120,
+          "stop" : 1766898550183,
+          "duration" : 63
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "TC-11C: Проверка стоимости в деталях заказа",
+        "uid" : "ac21d57ad6fa3ff5",
+        "parentUid" : "4f15cd95b45296c643a5bede0c9fcd1c",
+        "status" : "passed",
+        "time" : {
+          "start" : 1766898615856,
+          "stop" : 1766898615987,
+          "duration" : 131
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "TC-11D: Закрытие окна при нажатии 'Отмена'",
+        "uid" : "ccf51b9270a6036d",
+        "parentUid" : "4f15cd95b45296c643a5bede0c9fcd1c",
+        "status" : "skipped",
+        "time" : {
+          "start" : 1766898663683,
+          "stop" : 1766898663683,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "4f15cd95b45296c643a5bede0c9fcd1c"
+    }, {
+      "name" : "test_taxi_order",
+      "children" : [ {
+        "name" : "TC-08: Форма заказа содержит 6 тарифов",
+        "uid" : "18e61903c9d4ed03",
+        "parentUid" : "d031923025b876994653ea21aea9f64a",
+        "status" : "passed",
+        "time" : {
+          "start" : 1766898668650,
+          "stop" : 1766898669254,
+          "duration" : 604
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "TC-09: Описание появляется при наведении на иконку i",
+        "uid" : "4ce25c55581c3d60",
+        "parentUid" : "d031923025b876994653ea21aea9f64a",
+        "status" : "skipped",
+        "time" : {
+          "start" : 1766898678089,
+          "stop" : 1766898688393,
+          "duration" : 10304
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "TC-09: Описание тарифа 'Рабочий' соответствует ТЗ",
+        "uid" : "925f527edd805ab3",
+        "parentUid" : "d031923025b876994653ea21aea9f64a",
+        "status" : "skipped",
+        "time" : {
+          "start" : 1766898697378,
+          "stop" : 1766898708282,
+          "duration" : 10904
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "TC-09: Описание тарифа 'Сонный' соответствует ТЗ",
+        "uid" : "3c326b83a0b7ddf",
+        "parentUid" : "d031923025b876994653ea21aea9f64a",
+        "status" : "skipped",
+        "time" : {
+          "start" : 1766898713141,
+          "stop" : 1766898724026,
+          "duration" : 10885
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "TC-09: Описание тарифа 'Отпускной' соответствует ТЗ",
+        "uid" : "707edd2fd8aacdc9",
+        "parentUid" : "d031923025b876994653ea21aea9f64a",
+        "status" : "skipped",
+        "time" : {
+          "start" : 1766898728930,
+          "stop" : 1766898739848,
+          "duration" : 10918
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "TC-09: Описание тарифа 'Разговорчивый' соответствует ТЗ",
+        "uid" : "4cc7e0a94434187d",
+        "parentUid" : "d031923025b876994653ea21aea9f64a",
+        "status" : "skipped",
+        "time" : {
+          "start" : 1766898752739,
+          "stop" : 1766898763672,
+          "duration" : 10933
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "TC-09: Описание тарифа 'Утешительный' соответствует ТЗ",
+        "uid" : "9a5d68223db990c7",
+        "parentUid" : "d031923025b876994653ea21aea9f64a",
+        "status" : "skipped",
+        "time" : {
+          "start" : 1766898768530,
+          "stop" : 1766898779420,
+          "duration" : 10890
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "TC-09: Описание тарифа 'Глянцевый' соответствует ТЗ",
+        "uid" : "3fd06ac6e9e12e26",
+        "parentUid" : "d031923025b876994653ea21aea9f64a",
+        "status" : "skipped",
+        "time" : {
+          "start" : 1766898785837,
+          "stop" : 1766898796729,
+          "duration" : 10892
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "TC-10: Форма заказа содержит все обязательные поля",
+        "uid" : "9f487388fa6c256f",
+        "parentUid" : "d031923025b876994653ea21aea9f64a",
+        "status" : "passed",
+        "time" : {
+          "start" : 1766898809806,
+          "stop" : 1766898810525,
+          "duration" : 719
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "TC-10: Кнопка заказа отображается на форме",
+        "uid" : "11c8bacb77ff9f62",
+        "parentUid" : "d031923025b876994653ea21aea9f64a",
+        "status" : "passed",
+        "time" : {
+          "start" : 1766898819289,
+          "stop" : 1766898819339,
+          "duration" : 50
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "d031923025b876994653ea21aea9f64a"
+    }, {
+      "name" : "test_taxi_preparation",
+      "children" : [ {
+        "name" : "TC-04: Переключение между видами маршрута",
+        "uid" : "8e59462f7fac98fe",
+        "parentUid" : "dd8420230d74da1352cf83ed9b6eb70a",
+        "status" : "passed",
+        "time" : {
+          "start" : 1766898827914,
+          "stop" : 1766898828173,
+          "duration" : 259
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "TC-05: Режим 'Свой' активирует типы передвижения",
+        "uid" : "b52b964a46cc3ad2",
+        "parentUid" : "dd8420230d74da1352cf83ed9b6eb70a",
+        "status" : "passed",
+        "time" : {
+          "start" : 1766898836885,
+          "stop" : 1766898837118,
+          "duration" : 233
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "TC-06: Кнопка 'Вызвать такси' активна в режиме 'Быстрый'",
+        "uid" : "cb806aa61eabd32d",
+        "parentUid" : "dd8420230d74da1352cf83ed9b6eb70a",
+        "status" : "passed",
+        "time" : {
+          "start" : 1766898845788,
+          "stop" : 1766898845935,
+          "duration" : 147
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "TC-07: Кнопка 'Забронировать' активна для Драйва",
+        "uid" : "18aee60725ddc8de",
+        "parentUid" : "dd8420230d74da1352cf83ed9b6eb70a",
+        "status" : "passed",
+        "time" : {
+          "start" : 1766898854489,
+          "stop" : 1766898854885,
+          "duration" : 396
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "dd8420230d74da1352cf83ed9b6eb70a"
+    } ],
+    "uid" : "bf49149a3821e34f7608bb6885d52868"
+  } ]
+}

@@ -1,0 +1,409 @@
+{
+  "424bb9d41500f7736d4e9e0a4b660f3f" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 1,
+      "passed" : 0,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "3c326b83a0b7ddf",
+      "status" : "skipped",
+      "statusDetails" : "XFAIL Баг AAA-003: описание не соответствует ТЗ\n\nselenium.common.exceptions.TimeoutException: Message: Элемент ('xpath', \"//div[@class='tcard'][.//div[text()='Сонный']]//button[@data-for='tariff-card-1']\") не появился\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff7b5b4a235\n\t0x7ff7b58a2650\n\t0x7ff7b56316dd\n\t0x7ff7b568a27e\n\t0x7ff7b568a58c\n\t0x7ff7b56ded77\n\t0x7ff7b56dbaba\n\t0x7ff7b567b0ed\n\t0x7ff7b567bf63\n\t0x7ff7b5b75d60\n\t0x7ff7b5b6fe8a\n\t0x7ff7b5b91005\n\t0x7ff7b58bd73e\n\t0x7ff7b58c4e3f\n\t0x7ff7b58ab7e4\n\t0x7ff7b58ab99f\n\t0x7ff7b5891908\n\t0x7ffbd3e0e8d7\n\t0x7ffbd58ec53c",
+      "time" : {
+        "start" : 1766898713141,
+        "stop" : 1766898724026,
+        "duration" : 10885
+      }
+    } ]
+  },
+  "234c400dd95fcf35f54064fcf7d47082" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "8e59462f7fac98fe",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766898827914,
+        "stop" : 1766898828173,
+        "duration" : 259
+      }
+    } ]
+  },
+  "1d1579099ee83f38ad0538bb48d02129" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 1,
+      "passed" : 0,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "9a5d68223db990c7",
+      "status" : "skipped",
+      "statusDetails" : "XFAIL Баг AAA-006: описание не соответствует ТЗ\n\nselenium.common.exceptions.TimeoutException: Message: Элемент ('xpath', \"//div[@class='tcard'][.//div[text()='Утешительный']]//button[@data-for='tariff-card-4']\") не появился\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff7b5b4a235\n\t0x7ff7b58a2650\n\t0x7ff7b56316dd\n\t0x7ff7b568a27e\n\t0x7ff7b568a58c\n\t0x7ff7b56ded77\n\t0x7ff7b56dbaba\n\t0x7ff7b567b0ed\n\t0x7ff7b567bf63\n\t0x7ff7b5b75d60\n\t0x7ff7b5b6fe8a\n\t0x7ff7b5b91005\n\t0x7ff7b58bd73e\n\t0x7ff7b58c4e3f\n\t0x7ff7b58ab7e4\n\t0x7ff7b58ab99f\n\t0x7ff7b5891908\n\t0x7ffbd3e0e8d7\n\t0x7ffbd58ec53c",
+      "time" : {
+        "start" : 1766898768530,
+        "stop" : 1766898779420,
+        "duration" : 10890
+      }
+    } ]
+  },
+  "999a535d7644643e856c309da6e9dae0" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "ac21d57ad6fa3ff5",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766898615856,
+        "stop" : 1766898615987,
+        "duration" : 131
+      }
+    } ]
+  },
+  "fc585f1ddf8940d00da3349c21bfc918" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 1,
+      "passed" : 0,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "4ce25c55581c3d60",
+      "status" : "skipped",
+      "statusDetails" : "XFAIL Баг AAA-001: тултип с описанием не появляется при наведении, только после выбора тарифа\n\nselenium.common.exceptions.TimeoutException: Message: Элемент ('xpath', \"//div[@class='tcard'][.//div[text()='Рабочий']]//button[@data-for='tariff-card-0']\") не появился\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff7b5b4a235\n\t0x7ff7b58a2650\n\t0x7ff7b56316dd\n\t0x7ff7b568a27e\n\t0x7ff7b568a58c\n\t0x7ff7b56ded77\n\t0x7ff7b56dbaba\n\t0x7ff7b567b0ed\n\t0x7ff7b567bf63\n\t0x7ff7b5b75d60\n\t0x7ff7b5b6fe8a\n\t0x7ff7b5b91005\n\t0x7ff7b58bd73e\n\t0x7ff7b58c4e3f\n\t0x7ff7b58ab7e4\n\t0x7ff7b58ab99f\n\t0x7ff7b5891908\n\t0x7ffbd3e0e8d7\n\t0x7ffbd58ec53c",
+      "time" : {
+        "start" : 1766898678089,
+        "stop" : 1766898688393,
+        "duration" : 10304
+      }
+    } ]
+  },
+  "44035e2b77a532ca2d74f7827c2fa666" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 1,
+      "passed" : 0,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "ccf51b9270a6036d",
+      "status" : "skipped",
+      "statusDetails" : "XFAIL Баг AAA-008: окно не закрывается после нажатия 'Отмена'\n\nAttributeError: 'CompletedOrderPage' object has no attribute 'cancel_order_and_wait_close'",
+      "time" : {
+        "start" : 1766898663683,
+        "stop" : 1766898663683,
+        "duration" : 0
+      }
+    } ]
+  },
+  "b46d04bbaeb7bb94935084bd3d215cf3" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 1,
+      "passed" : 0,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "707edd2fd8aacdc9",
+      "status" : "skipped",
+      "statusDetails" : "XFAIL Баг AAA-004: описание не соответствует ТЗ\n\nselenium.common.exceptions.TimeoutException: Message: Элемент ('xpath', \"//div[@class='tcard'][.//div[text()='Отпускной']]//button[@data-for='tariff-card-2']\") не появился\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff7b5b4a235\n\t0x7ff7b58a2650\n\t0x7ff7b56316dd\n\t0x7ff7b568a27e\n\t0x7ff7b568a58c\n\t0x7ff7b56ded77\n\t0x7ff7b56dbaba\n\t0x7ff7b567b0ed\n\t0x7ff7b567bf63\n\t0x7ff7b5b75d60\n\t0x7ff7b5b6fe8a\n\t0x7ff7b5b91005\n\t0x7ff7b58bd73e\n\t0x7ff7b58c4e3f\n\t0x7ff7b58ab7e4\n\t0x7ff7b58ab99f\n\t0x7ff7b5891908\n\t0x7ffbd3e0e8d7\n\t0x7ffbd58ec53c",
+      "time" : {
+        "start" : 1766898728930,
+        "stop" : 1766898739848,
+        "duration" : 10918
+      }
+    } ]
+  },
+  "a0ef9df506024fb766f52c0610cca925" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "21916c7b241565a7",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766898450556,
+        "stop" : 1766898450674,
+        "duration" : 118
+      }
+    } ]
+  },
+  "7b0332b0fa4bc1c9656e6b74c8309c3c" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "cb806aa61eabd32d",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766898845788,
+        "stop" : 1766898845935,
+        "duration" : 147
+      }
+    } ]
+  },
+  "a0392373a04db18c3ded12d6ea5ba9d9" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "9f487388fa6c256f",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766898809806,
+        "stop" : 1766898810525,
+        "duration" : 719
+      }
+    } ]
+  },
+  "058187dc604978752c6c349bd8b2ef58" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "8fd352bb03addd0d",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766898459456,
+        "stop" : 1766898460054,
+        "duration" : 598
+      }
+    } ]
+  },
+  "c9591a87c01bfff4279ec72208b72042" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "18aee60725ddc8de",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766898854489,
+        "stop" : 1766898854885,
+        "duration" : 396
+      }
+    } ]
+  },
+  "e6a5347833c811657e020b88c6d07d33" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 1,
+      "passed" : 0,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "3fd06ac6e9e12e26",
+      "status" : "skipped",
+      "statusDetails" : "XFAIL Баг AAA-007: описание не соответствует ТЗ\n\nselenium.common.exceptions.TimeoutException: Message: Элемент ('xpath', \"//div[@class='tcard'][.//div[text()='Глянцевый']]//button[@data-for='tariff-card-5']\") не появился\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff7b5b4a235\n\t0x7ff7b58a2650\n\t0x7ff7b56316dd\n\t0x7ff7b568a27e\n\t0x7ff7b568a58c\n\t0x7ff7b56ded77\n\t0x7ff7b56dbaba\n\t0x7ff7b567b0ed\n\t0x7ff7b567bf63\n\t0x7ff7b5b75d60\n\t0x7ff7b5b6fe8a\n\t0x7ff7b5b91005\n\t0x7ff7b58bd73e\n\t0x7ff7b58c4e3f\n\t0x7ff7b58ab7e4\n\t0x7ff7b58ab99f\n\t0x7ff7b5891908\n\t0x7ffbd3e0e8d7\n\t0x7ffbd58ec53c",
+      "time" : {
+        "start" : 1766898785837,
+        "stop" : 1766898796729,
+        "duration" : 10892
+      }
+    } ]
+  },
+  "2cb86a763bec36e421f95836bb4295bd" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "18e61903c9d4ed03",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766898668650,
+        "stop" : 1766898669254,
+        "duration" : 604
+      }
+    } ]
+  },
+  "bfb5717178da944d1c937a7a41ce8428" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "b52b964a46cc3ad2",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766898836885,
+        "stop" : 1766898837118,
+        "duration" : 233
+      }
+    } ]
+  },
+  "0c0798030a6e5e577c03e9910b1fe4b8" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 1,
+      "passed" : 0,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "925f527edd805ab3",
+      "status" : "skipped",
+      "statusDetails" : "XFAIL Баг AAA-002: описание не соответствует ТЗ\n\nselenium.common.exceptions.TimeoutException: Message: Элемент ('xpath', \"//div[@class='tcard'][.//div[text()='Рабочий']]//button[@data-for='tariff-card-0']\") не появился\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff7b5b4a235\n\t0x7ff7b58a2650\n\t0x7ff7b56316dd\n\t0x7ff7b568a27e\n\t0x7ff7b568a58c\n\t0x7ff7b56ded77\n\t0x7ff7b56dbaba\n\t0x7ff7b567b0ed\n\t0x7ff7b567bf63\n\t0x7ff7b5b75d60\n\t0x7ff7b5b6fe8a\n\t0x7ff7b5b91005\n\t0x7ff7b58bd73e\n\t0x7ff7b58c4e3f\n\t0x7ff7b58ab7e4\n\t0x7ff7b58ab99f\n\t0x7ff7b5891908\n\t0x7ffbd3e0e8d7\n\t0x7ffbd58ec53c",
+      "time" : {
+        "start" : 1766898697378,
+        "stop" : 1766898708282,
+        "duration" : 10904
+      }
+    } ]
+  },
+  "bf77130ecc51a3d698f166f3813721f4" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "cdb90fed4dabe25",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766898550120,
+        "stop" : 1766898550183,
+        "duration" : 63
+      }
+    } ]
+  },
+  "be458fbfba95a192850f0f0b1d8c87c2" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "dfaf716f37cb40ed",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766898490443,
+        "stop" : 1766898491008,
+        "duration" : 565
+      }
+    } ]
+  },
+  "33468ef0738f4d867db5c93a28ffb805" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "11c8bacb77ff9f62",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766898819289,
+        "stop" : 1766898819339,
+        "duration" : 50
+      }
+    } ]
+  },
+  "1e4728d434f81c4db95613b8974cb626" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "675e27e4915afe85",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766898441626,
+        "stop" : 1766898441807,
+        "duration" : 181
+      }
+    } ]
+  },
+  "6eb98309a42fa53f6ce0dbb17bea1ab1" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 1,
+      "passed" : 0,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "4cc7e0a94434187d",
+      "status" : "skipped",
+      "statusDetails" : "XFAIL Баг AAA-005: описание не соответствует ТЗ\n\nselenium.common.exceptions.TimeoutException: Message: Элемент ('xpath', \"//div[@class='tcard'][.//div[text()='Разговорчивый']]//button[@data-for='tariff-card-3']\") не появился\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff7b5b4a235\n\t0x7ff7b58a2650\n\t0x7ff7b56316dd\n\t0x7ff7b568a27e\n\t0x7ff7b568a58c\n\t0x7ff7b56ded77\n\t0x7ff7b56dbaba\n\t0x7ff7b567b0ed\n\t0x7ff7b567bf63\n\t0x7ff7b5b75d60\n\t0x7ff7b5b6fe8a\n\t0x7ff7b5b91005\n\t0x7ff7b58bd73e\n\t0x7ff7b58c4e3f\n\t0x7ff7b58ab7e4\n\t0x7ff7b58ab99f\n\t0x7ff7b5891908\n\t0x7ffbd3e0e8d7\n\t0x7ffbd58ec53c",
+      "time" : {
+        "start" : 1766898752739,
+        "stop" : 1766898763672,
+        "duration" : 10933
+      }
+    } ]
+  }
+}

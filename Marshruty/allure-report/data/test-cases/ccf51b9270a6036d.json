@@ -1,0 +1,203 @@
+{
+  "uid" : "ccf51b9270a6036d",
+  "name" : "TC-11D: Закрытие окна при нажатии 'Отмена'",
+  "fullName" : "tests.test_taxi_full_flow.TestTaxiFullFlow#test_order_window_closes_on_cancel",
+  "historyId" : "44035e2b77a532ca2d74f7827c2fa666",
+  "time" : {
+    "start" : 1766898663683,
+    "stop" : 1766898663683,
+    "duration" : 0
+  },
+  "status" : "skipped",
+  "statusMessage" : "XFAIL Баг AAA-008: окно не закрывается после нажатия 'Отмена'\n\nAttributeError: 'CompletedOrderPage' object has no attribute 'cancel_order_and_wait_close'",
+  "statusTrace" : "self = <tests.test_taxi_full_flow.TestTaxiFullFlow object at 0x000002C753A12F00>\ncompleted_taxi_order = <pages.completed_order_page.CompletedOrderPage object at 0x000002C753BBF710>\n\n    @allure.title(\"TC-11D: Закрытие окна при нажатии 'Отмена'\")\n    @pytest.mark.xfail(reason=\"Баг AAA-008: окно не закрывается после нажатия 'Отмена'\")\n    def test_order_window_closes_on_cancel(self, completed_taxi_order):\n        completed_page = completed_taxi_order\n    \n        with allure.step(\"Нажать кнопку 'Отмена'\"):\n>           completed_page.cancel_order_and_wait_close()\nE           AttributeError: 'CompletedOrderPage' object has no attribute 'cancel_order_and_wait_close'\n\ntests\\test_taxi_full_flow.py:59: AttributeError",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "taxi_order_ready",
+    "time" : {
+      "start" : 1766898624731,
+      "stop" : 1766898625541,
+      "duration" : 810
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 0,
+    "hasContent" : false
+  }, {
+    "name" : "driver",
+    "time" : {
+      "start" : 1766898622240,
+      "stop" : 1766898624262,
+      "duration" : 2022
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 0,
+    "hasContent" : false
+  }, {
+    "name" : "completed_taxi_order",
+    "time" : {
+      "start" : 1766898646443,
+      "stop" : 1766898663683,
+      "duration" : 17240
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 0,
+    "hasContent" : false
+  }, {
+    "name" : "route_with_different_addresses",
+    "time" : {
+      "start" : 1766898624262,
+      "stop" : 1766898624731,
+      "duration" : 469
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 0,
+    "hasContent" : false
+  }, {
+    "name" : "main_page",
+    "time" : {
+      "start" : 1766898624262,
+      "stop" : 1766898624262,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 0,
+    "hasContent" : false
+  }, {
+    "name" : "waiting_for_taxi",
+    "time" : {
+      "start" : 1766898625541,
+      "stop" : 1766898646443,
+      "duration" : 20902
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 0,
+    "hasContent" : false
+  } ],
+  "testStage" : {
+    "status" : "skipped",
+    "statusMessage" : "XFAIL Баг AAA-008: окно не закрывается после нажатия 'Отмена'\n\nAttributeError: 'CompletedOrderPage' object has no attribute 'cancel_order_and_wait_close'",
+    "statusTrace" : "self = <tests.test_taxi_full_flow.TestTaxiFullFlow object at 0x000002C753A12F00>\ncompleted_taxi_order = <pages.completed_order_page.CompletedOrderPage object at 0x000002C753BBF710>\n\n    @allure.title(\"TC-11D: Закрытие окна при нажатии 'Отмена'\")\n    @pytest.mark.xfail(reason=\"Баг AAA-008: окно не закрывается после нажатия 'Отмена'\")\n    def test_order_window_closes_on_cancel(self, completed_taxi_order):\n        completed_page = completed_taxi_order\n    \n        with allure.step(\"Нажать кнопку 'Отмена'\"):\n>           completed_page.cancel_order_and_wait_close()\nE           AttributeError: 'CompletedOrderPage' object has no attribute 'cancel_order_and_wait_close'\n\ntests\\test_taxi_full_flow.py:59: AttributeError",
+    "steps" : [ {
+      "name" : "Нажать кнопку 'Отмена'",
+      "time" : {
+        "start" : 1766898663683,
+        "stop" : 1766898663683,
+        "duration" : 0
+      },
+      "status" : "broken",
+      "statusMessage" : "AttributeError: 'CompletedOrderPage' object has no attribute 'cancel_order_and_wait_close'\n",
+      "statusTrace" : "  File \"D:\\Python_ya\\Sprint_10\\Marshruty\\tests\\test_taxi_full_flow.py\", line 59, in test_order_window_closes_on_cancel\n    completed_page.cancel_order_and_wait_close()\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : true,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    } ],
+    "attachments" : [ {
+      "uid" : "ac1dc28c3e88d1e7",
+      "name" : "log",
+      "source" : "ac1dc28c3e88d1e7.txt",
+      "type" : "text/plain",
+      "size" : 384
+    } ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : true,
+    "attachmentsCount" : 1,
+    "stepsCount" : 1,
+    "hasContent" : true
+  },
+  "afterStages" : [ {
+    "name" : "driver::0",
+    "time" : {
+      "start" : 1766898663757,
+      "stop" : 1766898665942,
+      "duration" : 2185
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 0,
+    "hasContent" : false
+  } ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "Полный флоу заказа такси"
+  }, {
+    "name" : "tag",
+    "value" : "@pytest.mark.xfail(reason='Баг AAA-008: окно не закрывается после нажатия 'Отмена'')"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_taxi_full_flow"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestTaxiFullFlow"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-R7VCIFF"
+  }, {
+    "name" : "thread",
+    "value" : "10852-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_taxi_full_flow"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.xfail(reason='Баг AAA-008: окно не закрывается после нажатия 'Отмена'')" ]
+  },
+  "source" : "ccf51b9270a6036d.json",
+  "parameterValues" : [ ]
+}
