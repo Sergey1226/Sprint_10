@@ -1,0 +1,156 @@
+{
+  "uid" : "9a5d68223db990c7",
+  "name" : "TC-09: Описание тарифа 'Утешительный' соответствует ТЗ",
+  "fullName" : "tests.test_taxi_order.TestTaxiOrder#test_comfort_tariff_description_matches_tz",
+  "historyId" : "1d1579099ee83f38ad0538bb48d02129",
+  "time" : {
+    "start" : 1766898768530,
+    "stop" : 1766898779420,
+    "duration" : 10890
+  },
+  "status" : "skipped",
+  "statusMessage" : "XFAIL Баг AAA-006: описание не соответствует ТЗ\n\nselenium.common.exceptions.TimeoutException: Message: Элемент ('xpath', \"//div[@class='tcard'][.//div[text()='Утешительный']]//button[@data-for='tariff-card-4']\") не появился\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff7b5b4a235\n\t0x7ff7b58a2650\n\t0x7ff7b56316dd\n\t0x7ff7b568a27e\n\t0x7ff7b568a58c\n\t0x7ff7b56ded77\n\t0x7ff7b56dbaba\n\t0x7ff7b567b0ed\n\t0x7ff7b567bf63\n\t0x7ff7b5b75d60\n\t0x7ff7b5b6fe8a\n\t0x7ff7b5b91005\n\t0x7ff7b58bd73e\n\t0x7ff7b58c4e3f\n\t0x7ff7b58ab7e4\n\t0x7ff7b58ab99f\n\t0x7ff7b5891908\n\t0x7ffbd3e0e8d7\n\t0x7ffbd58ec53c",
+  "statusTrace" : "self = <tests.test_taxi_order.TestTaxiOrder object at 0x000002C753B8C380>\ntaxi_order_page = <pages.taxi_order_page.TaxiOrderPage object at 0x000002C753B8E180>\n\n    @allure.title(\"TC-09: Описание тарифа 'Утешительный' соответствует ТЗ\")\n    @pytest.mark.xfail(reason=\"Баг AAA-006: описание не соответствует ТЗ\")\n    def test_comfort_tariff_description_matches_tz(self, taxi_order_page):\n        taxi_order_page.select_comfort_tariff()\n>       taxi_order_page.hover_comfort_info_icon()\n\ntests\\test_taxi_order.py:79: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\npages\\taxi_order_page.py:49: in hover_comfort_info_icon\n    self.hover(TaxiOrderLocators.COMFORT_INFO_ICON)\npages\\base_page.py:52: in hover\n    element = self.wait_for_element(locator)\npages\\base_page.py:42: in wait_for_element\n    return wait.until(\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nself = <selenium.webdriver.support.wait.WebDriverWait (session=\"1b8bab28fb8ddbe6f4d9fa9b1efe8553\")>\nmethod = <function visibility_of_element_located.<locals>._predicate at 0x000002C753BF8CC0>\nmessage = 'Элемент (\\'xpath\\', \"//div[@class=\\'tcard\\'][.//div[text()=\\'Утешительный\\']]//button[@data-for=\\'tariff-card-4\\']\") не появился'\n\n    def until(self, method: Callable[[WebDriver], Union[Literal[False], T]], message: str = \"\") -> T:\n        \"\"\"Calls the method provided with the driver as an argument until the \\\n        return value does not evaluate to ``False``.\n    \n        :param method: callable(WebDriver)\n        :param message: optional message for :exc:`TimeoutException`\n        :returns: the result of the last call to `method`\n        :raises: :exc:`selenium.common.exceptions.TimeoutException` if timeout occurs\n        \"\"\"\n        screen = None\n        stacktrace = None\n    \n        end_time = time.monotonic() + self._timeout\n        while True:\n            try:\n                value = method(self._driver)\n                if value:\n                    return value\n            except self._ignored_exceptions as exc:\n                screen = getattr(exc, \"screen\", None)\n                stacktrace = getattr(exc, \"stacktrace\", None)\n            time.sleep(self._poll)\n            if time.monotonic() > end_time:\n                break\n>       raise TimeoutException(message, screen, stacktrace)\nE       selenium.common.exceptions.TimeoutException: Message: Элемент ('xpath', \"//div[@class='tcard'][.//div[text()='Утешительный']]//button[@data-for='tariff-card-4']\") не появился\nE       Stacktrace:\nE       Symbols not available. Dumping unresolved backtrace:\nE       \t0x7ff7b5b4a235\nE       \t0x7ff7b58a2650\nE       \t0x7ff7b56316dd\nE       \t0x7ff7b568a27e\nE       \t0x7ff7b568a58c\nE       \t0x7ff7b56ded77\nE       \t0x7ff7b56dbaba\nE       \t0x7ff7b567b0ed\nE       \t0x7ff7b567bf63\nE       \t0x7ff7b5b75d60\nE       \t0x7ff7b5b6fe8a\nE       \t0x7ff7b5b91005\nE       \t0x7ff7b58bd73e\nE       \t0x7ff7b58c4e3f\nE       \t0x7ff7b58ab7e4\nE       \t0x7ff7b58ab99f\nE       \t0x7ff7b5891908\nE       \t0x7ffbd3e0e8d7\nE       \t0x7ffbd58ec53c\n\nC:\\Users\\Admin\\AppData\\Roaming\\Python\\Python312\\site-packages\\selenium\\webdriver\\support\\wait.py:101: TimeoutException",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "main_page",
+    "time" : {
+      "start" : 1766898767856,
+      "stop" : 1766898767856,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 0,
+    "hasContent" : false
+  }, {
+    "name" : "route_with_different_addresses",
+    "time" : {
+      "start" : 1766898767856,
+      "stop" : 1766898768322,
+      "duration" : 466
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 0,
+    "hasContent" : false
+  }, {
+    "name" : "driver",
+    "time" : {
+      "start" : 1766898765806,
+      "stop" : 1766898767856,
+      "duration" : 2050
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 0,
+    "hasContent" : false
+  }, {
+    "name" : "taxi_order_page",
+    "time" : {
+      "start" : 1766898768322,
+      "stop" : 1766898768530,
+      "duration" : 208
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 0,
+    "hasContent" : false
+  } ],
+  "testStage" : {
+    "status" : "skipped",
+    "statusMessage" : "XFAIL Баг AAA-006: описание не соответствует ТЗ\n\nselenium.common.exceptions.TimeoutException: Message: Элемент ('xpath', \"//div[@class='tcard'][.//div[text()='Утешительный']]//button[@data-for='tariff-card-4']\") не появился\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff7b5b4a235\n\t0x7ff7b58a2650\n\t0x7ff7b56316dd\n\t0x7ff7b568a27e\n\t0x7ff7b568a58c\n\t0x7ff7b56ded77\n\t0x7ff7b56dbaba\n\t0x7ff7b567b0ed\n\t0x7ff7b567bf63\n\t0x7ff7b5b75d60\n\t0x7ff7b5b6fe8a\n\t0x7ff7b5b91005\n\t0x7ff7b58bd73e\n\t0x7ff7b58c4e3f\n\t0x7ff7b58ab7e4\n\t0x7ff7b58ab99f\n\t0x7ff7b5891908\n\t0x7ffbd3e0e8d7\n\t0x7ffbd58ec53c",
+    "statusTrace" : "self = <tests.test_taxi_order.TestTaxiOrder object at 0x000002C753B8C380>\ntaxi_order_page = <pages.taxi_order_page.TaxiOrderPage object at 0x000002C753B8E180>\n\n    @allure.title(\"TC-09: Описание тарифа 'Утешительный' соответствует ТЗ\")\n    @pytest.mark.xfail(reason=\"Баг AAA-006: описание не соответствует ТЗ\")\n    def test_comfort_tariff_description_matches_tz(self, taxi_order_page):\n        taxi_order_page.select_comfort_tariff()\n>       taxi_order_page.hover_comfort_info_icon()\n\ntests\\test_taxi_order.py:79: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\npages\\taxi_order_page.py:49: in hover_comfort_info_icon\n    self.hover(TaxiOrderLocators.COMFORT_INFO_ICON)\npages\\base_page.py:52: in hover\n    element = self.wait_for_element(locator)\npages\\base_page.py:42: in wait_for_element\n    return wait.until(\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nself = <selenium.webdriver.support.wait.WebDriverWait (session=\"1b8bab28fb8ddbe6f4d9fa9b1efe8553\")>\nmethod = <function visibility_of_element_located.<locals>._predicate at 0x000002C753BF8CC0>\nmessage = 'Элемент (\\'xpath\\', \"//div[@class=\\'tcard\\'][.//div[text()=\\'Утешительный\\']]//button[@data-for=\\'tariff-card-4\\']\") не появился'\n\n    def until(self, method: Callable[[WebDriver], Union[Literal[False], T]], message: str = \"\") -> T:\n        \"\"\"Calls the method provided with the driver as an argument until the \\\n        return value does not evaluate to ``False``.\n    \n        :param method: callable(WebDriver)\n        :param message: optional message for :exc:`TimeoutException`\n        :returns: the result of the last call to `method`\n        :raises: :exc:`selenium.common.exceptions.TimeoutException` if timeout occurs\n        \"\"\"\n        screen = None\n        stacktrace = None\n    \n        end_time = time.monotonic() + self._timeout\n        while True:\n            try:\n                value = method(self._driver)\n                if value:\n                    return value\n            except self._ignored_exceptions as exc:\n                screen = getattr(exc, \"screen\", None)\n                stacktrace = getattr(exc, \"stacktrace\", None)\n            time.sleep(self._poll)\n            if time.monotonic() > end_time:\n                break\n>       raise TimeoutException(message, screen, stacktrace)\nE       selenium.common.exceptions.TimeoutException: Message: Элемент ('xpath', \"//div[@class='tcard'][.//div[text()='Утешительный']]//button[@data-for='tariff-card-4']\") не появился\nE       Stacktrace:\nE       Symbols not available. Dumping unresolved backtrace:\nE       \t0x7ff7b5b4a235\nE       \t0x7ff7b58a2650\nE       \t0x7ff7b56316dd\nE       \t0x7ff7b568a27e\nE       \t0x7ff7b568a58c\nE       \t0x7ff7b56ded77\nE       \t0x7ff7b56dbaba\nE       \t0x7ff7b567b0ed\nE       \t0x7ff7b567bf63\nE       \t0x7ff7b5b75d60\nE       \t0x7ff7b5b6fe8a\nE       \t0x7ff7b5b91005\nE       \t0x7ff7b58bd73e\nE       \t0x7ff7b58c4e3f\nE       \t0x7ff7b58ab7e4\nE       \t0x7ff7b58ab99f\nE       \t0x7ff7b5891908\nE       \t0x7ffbd3e0e8d7\nE       \t0x7ffbd58ec53c\n\nC:\\Users\\Admin\\AppData\\Roaming\\Python\\Python312\\site-packages\\selenium\\webdriver\\support\\wait.py:101: TimeoutException",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "92b59eeeb017ff82",
+      "name" : "log",
+      "source" : "92b59eeeb017ff82.txt",
+      "type" : "text/plain",
+      "size" : 384
+    } ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : true,
+    "attachmentsCount" : 1,
+    "stepsCount" : 0,
+    "hasContent" : true
+  },
+  "afterStages" : [ {
+    "name" : "driver::0",
+    "time" : {
+      "start" : 1766898779431,
+      "stop" : 1766898783170,
+      "duration" : 3739
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 0,
+    "hasContent" : false
+  } ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "Заказ тарифа Такси"
+  }, {
+    "name" : "tag",
+    "value" : "@pytest.mark.xfail(reason='Баг AAA-006: описание не соответствует ТЗ')"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_taxi_order"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestTaxiOrder"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-R7VCIFF"
+  }, {
+    "name" : "thread",
+    "value" : "10852-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_taxi_order"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.xfail(reason='Баг AAA-006: описание не соответствует ТЗ')" ]
+  },
+  "source" : "9a5d68223db990c7.json",
+  "parameterValues" : [ ]
+}

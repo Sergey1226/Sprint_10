@@ -1,0 +1,301 @@
+{
+  "uid" : "98d3104e051c652961429bf95fa0b5d6",
+  "name" : "suites",
+  "children" : [ {
+    "name" : "tests",
+    "children" : [ {
+      "name" : "test_route_block",
+      "children" : [ {
+        "name" : "TestRouteBlock",
+        "children" : [ {
+          "name" : "TC-02: Блок маршрута отображается для разных адресов",
+          "uid" : "675e27e4915afe85",
+          "parentUid" : "24994ce4eafa8f4b316972d99ac4f7bc",
+          "status" : "passed",
+          "time" : {
+            "start" : 1766898441626,
+            "stop" : 1766898441807,
+            "duration" : 181
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "TC-03: Блок маршрута отображается для одинаковых адресов",
+          "uid" : "21916c7b241565a7",
+          "parentUid" : "24994ce4eafa8f4b316972d99ac4f7bc",
+          "status" : "passed",
+          "time" : {
+            "start" : 1766898450556,
+            "stop" : 1766898450674,
+            "duration" : 118
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "24994ce4eafa8f4b316972d99ac4f7bc"
+      } ],
+      "uid" : "9b21c3bac10c8229a27412e26318c03b"
+    }, {
+      "name" : "test_route_drawing",
+      "children" : [ {
+        "name" : "TestRouteDrawing",
+        "children" : [ {
+          "name" : "TC-01: На карте отображаются две точки для разных адресов",
+          "uid" : "8fd352bb03addd0d",
+          "parentUid" : "8c3cb5f8911c966aebf2b0059ab53fa6",
+          "status" : "passed",
+          "time" : {
+            "start" : 1766898459456,
+            "stop" : 1766898460054,
+            "duration" : 598
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "8c3cb5f8911c966aebf2b0059ab53fa6"
+      } ],
+      "uid" : "f10aee00981c6b4c9c2a0f2469a0aa49"
+    }, {
+      "name" : "test_taxi_full_flow",
+      "children" : [ {
+        "name" : "TestTaxiFullFlow",
+        "children" : [ {
+          "name" : "TC-11A: Появление окна ожидания машины",
+          "uid" : "dfaf716f37cb40ed",
+          "parentUid" : "eea48e828cfe863831348ba63c726f0d",
+          "status" : "passed",
+          "time" : {
+            "start" : 1766898490443,
+            "stop" : 1766898491008,
+            "duration" : 565
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "TC-11B: Окно совершенного заказа после таймера",
+          "uid" : "cdb90fed4dabe25",
+          "parentUid" : "eea48e828cfe863831348ba63c726f0d",
+          "status" : "passed",
+          "time" : {
+            "start" : 1766898550120,
+            "stop" : 1766898550183,
+            "duration" : 63
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "TC-11C: Проверка стоимости в деталях заказа",
+          "uid" : "ac21d57ad6fa3ff5",
+          "parentUid" : "eea48e828cfe863831348ba63c726f0d",
+          "status" : "passed",
+          "time" : {
+            "start" : 1766898615856,
+            "stop" : 1766898615987,
+            "duration" : 131
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "TC-11D: Закрытие окна при нажатии 'Отмена'",
+          "uid" : "ccf51b9270a6036d",
+          "parentUid" : "eea48e828cfe863831348ba63c726f0d",
+          "status" : "skipped",
+          "time" : {
+            "start" : 1766898663683,
+            "stop" : 1766898663683,
+            "duration" : 0
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "eea48e828cfe863831348ba63c726f0d"
+      } ],
+      "uid" : "3ddbab70abfc7da4055c192ec99e878e"
+    }, {
+      "name" : "test_taxi_order",
+      "children" : [ {
+        "name" : "TestTaxiOrder",
+        "children" : [ {
+          "name" : "TC-08: Форма заказа содержит 6 тарифов",
+          "uid" : "18e61903c9d4ed03",
+          "parentUid" : "0579ac6e62eb4ddfd8c405ea2b28f7cf",
+          "status" : "passed",
+          "time" : {
+            "start" : 1766898668650,
+            "stop" : 1766898669254,
+            "duration" : 604
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "TC-09: Описание появляется при наведении на иконку i",
+          "uid" : "4ce25c55581c3d60",
+          "parentUid" : "0579ac6e62eb4ddfd8c405ea2b28f7cf",
+          "status" : "skipped",
+          "time" : {
+            "start" : 1766898678089,
+            "stop" : 1766898688393,
+            "duration" : 10304
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "TC-09: Описание тарифа 'Рабочий' соответствует ТЗ",
+          "uid" : "925f527edd805ab3",
+          "parentUid" : "0579ac6e62eb4ddfd8c405ea2b28f7cf",
+          "status" : "skipped",
+          "time" : {
+            "start" : 1766898697378,
+            "stop" : 1766898708282,
+            "duration" : 10904
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "TC-09: Описание тарифа 'Сонный' соответствует ТЗ",
+          "uid" : "3c326b83a0b7ddf",
+          "parentUid" : "0579ac6e62eb4ddfd8c405ea2b28f7cf",
+          "status" : "skipped",
+          "time" : {
+            "start" : 1766898713141,
+            "stop" : 1766898724026,
+            "duration" : 10885
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "TC-09: Описание тарифа 'Отпускной' соответствует ТЗ",
+          "uid" : "707edd2fd8aacdc9",
+          "parentUid" : "0579ac6e62eb4ddfd8c405ea2b28f7cf",
+          "status" : "skipped",
+          "time" : {
+            "start" : 1766898728930,
+            "stop" : 1766898739848,
+            "duration" : 10918
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "TC-09: Описание тарифа 'Разговорчивый' соответствует ТЗ",
+          "uid" : "4cc7e0a94434187d",
+          "parentUid" : "0579ac6e62eb4ddfd8c405ea2b28f7cf",
+          "status" : "skipped",
+          "time" : {
+            "start" : 1766898752739,
+            "stop" : 1766898763672,
+            "duration" : 10933
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "TC-09: Описание тарифа 'Утешительный' соответствует ТЗ",
+          "uid" : "9a5d68223db990c7",
+          "parentUid" : "0579ac6e62eb4ddfd8c405ea2b28f7cf",
+          "status" : "skipped",
+          "time" : {
+            "start" : 1766898768530,
+            "stop" : 1766898779420,
+            "duration" : 10890
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "TC-09: Описание тарифа 'Глянцевый' соответствует ТЗ",
+          "uid" : "3fd06ac6e9e12e26",
+          "parentUid" : "0579ac6e62eb4ddfd8c405ea2b28f7cf",
+          "status" : "skipped",
+          "time" : {
+            "start" : 1766898785837,
+            "stop" : 1766898796729,
+            "duration" : 10892
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "TC-10: Форма заказа содержит все обязательные поля",
+          "uid" : "9f487388fa6c256f",
+          "parentUid" : "0579ac6e62eb4ddfd8c405ea2b28f7cf",
+          "status" : "passed",
+          "time" : {
+            "start" : 1766898809806,
+            "stop" : 1766898810525,
+            "duration" : 719
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "TC-10: Кнопка заказа отображается на форме",
+          "uid" : "11c8bacb77ff9f62",
+          "parentUid" : "0579ac6e62eb4ddfd8c405ea2b28f7cf",
+          "status" : "passed",
+          "time" : {
+            "start" : 1766898819289,
+            "stop" : 1766898819339,
+            "duration" : 50
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "0579ac6e62eb4ddfd8c405ea2b28f7cf"
+      } ],
+      "uid" : "0baeb11946a10047297ecebf1d9798eb"
+    }, {
+      "name" : "test_taxi_preparation",
+      "children" : [ {
+        "name" : "TestTaxiPreparation",
+        "children" : [ {
+          "name" : "TC-04: Переключение между видами маршрута",
+          "uid" : "8e59462f7fac98fe",
+          "parentUid" : "ae2a7d2faa7e39bf9e937d4ad606c03d",
+          "status" : "passed",
+          "time" : {
+            "start" : 1766898827914,
+            "stop" : 1766898828173,
+            "duration" : 259
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "TC-05: Режим 'Свой' активирует типы передвижения",
+          "uid" : "b52b964a46cc3ad2",
+          "parentUid" : "ae2a7d2faa7e39bf9e937d4ad606c03d",
+          "status" : "passed",
+          "time" : {
+            "start" : 1766898836885,
+            "stop" : 1766898837118,
+            "duration" : 233
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "TC-06: Кнопка 'Вызвать такси' активна в режиме 'Быстрый'",
+          "uid" : "cb806aa61eabd32d",
+          "parentUid" : "ae2a7d2faa7e39bf9e937d4ad606c03d",
+          "status" : "passed",
+          "time" : {
+            "start" : 1766898845788,
+            "stop" : 1766898845935,
+            "duration" : 147
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "TC-07: Кнопка 'Забронировать' активна для Драйва",
+          "uid" : "18aee60725ddc8de",
+          "parentUid" : "ae2a7d2faa7e39bf9e937d4ad606c03d",
+          "status" : "passed",
+          "time" : {
+            "start" : 1766898854489,
+            "stop" : 1766898854885,
+            "duration" : 396
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "ae2a7d2faa7e39bf9e937d4ad606c03d"
+      } ],
+      "uid" : "46f33c680a5baad6db22d38813818070"
+    } ],
+    "uid" : "e387fa4bb326b54ea8c19c2822aba374"
+  } ]
+}

@@ -1,0 +1,211 @@
+[ {
+  "uid" : "ac21d57ad6fa3ff5",
+  "name" : "TC-11C: Проверка стоимости в деталях заказа",
+  "time" : {
+    "start" : 1766898615856,
+    "stop" : 1766898615987,
+    "duration" : 131
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "8e59462f7fac98fe",
+  "name" : "TC-04: Переключение между видами маршрута",
+  "time" : {
+    "start" : 1766898827914,
+    "stop" : 1766898828173,
+    "duration" : 259
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "dfaf716f37cb40ed",
+  "name" : "TC-11A: Появление окна ожидания машины",
+  "time" : {
+    "start" : 1766898490443,
+    "stop" : 1766898491008,
+    "duration" : 565
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "cb806aa61eabd32d",
+  "name" : "TC-06: Кнопка 'Вызвать такси' активна в режиме 'Быстрый'",
+  "time" : {
+    "start" : 1766898845788,
+    "stop" : 1766898845935,
+    "duration" : 147
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "11c8bacb77ff9f62",
+  "name" : "TC-10: Кнопка заказа отображается на форме",
+  "time" : {
+    "start" : 1766898819289,
+    "stop" : 1766898819339,
+    "duration" : 50
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "925f527edd805ab3",
+  "name" : "TC-09: Описание тарифа 'Рабочий' соответствует ТЗ",
+  "time" : {
+    "start" : 1766898697378,
+    "stop" : 1766898708282,
+    "duration" : 10904
+  },
+  "status" : "skipped",
+  "severity" : "normal"
+}, {
+  "uid" : "8fd352bb03addd0d",
+  "name" : "TC-01: На карте отображаются две точки для разных адресов",
+  "time" : {
+    "start" : 1766898459456,
+    "stop" : 1766898460054,
+    "duration" : 598
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "ccf51b9270a6036d",
+  "name" : "TC-11D: Закрытие окна при нажатии 'Отмена'",
+  "time" : {
+    "start" : 1766898663683,
+    "stop" : 1766898663683,
+    "duration" : 0
+  },
+  "status" : "skipped",
+  "severity" : "normal"
+}, {
+  "uid" : "21916c7b241565a7",
+  "name" : "TC-03: Блок маршрута отображается для одинаковых адресов",
+  "time" : {
+    "start" : 1766898450556,
+    "stop" : 1766898450674,
+    "duration" : 118
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "9f487388fa6c256f",
+  "name" : "TC-10: Форма заказа содержит все обязательные поля",
+  "time" : {
+    "start" : 1766898809806,
+    "stop" : 1766898810525,
+    "duration" : 719
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "3c326b83a0b7ddf",
+  "name" : "TC-09: Описание тарифа 'Сонный' соответствует ТЗ",
+  "time" : {
+    "start" : 1766898713141,
+    "stop" : 1766898724026,
+    "duration" : 10885
+  },
+  "status" : "skipped",
+  "severity" : "normal"
+}, {
+  "uid" : "707edd2fd8aacdc9",
+  "name" : "TC-09: Описание тарифа 'Отпускной' соответствует ТЗ",
+  "time" : {
+    "start" : 1766898728930,
+    "stop" : 1766898739848,
+    "duration" : 10918
+  },
+  "status" : "skipped",
+  "severity" : "normal"
+}, {
+  "uid" : "cdb90fed4dabe25",
+  "name" : "TC-11B: Окно совершенного заказа после таймера",
+  "time" : {
+    "start" : 1766898550120,
+    "stop" : 1766898550183,
+    "duration" : 63
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "b52b964a46cc3ad2",
+  "name" : "TC-05: Режим 'Свой' активирует типы передвижения",
+  "time" : {
+    "start" : 1766898836885,
+    "stop" : 1766898837118,
+    "duration" : 233
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "4ce25c55581c3d60",
+  "name" : "TC-09: Описание появляется при наведении на иконку i",
+  "time" : {
+    "start" : 1766898678089,
+    "stop" : 1766898688393,
+    "duration" : 10304
+  },
+  "status" : "skipped",
+  "severity" : "normal"
+}, {
+  "uid" : "675e27e4915afe85",
+  "name" : "TC-02: Блок маршрута отображается для разных адресов",
+  "time" : {
+    "start" : 1766898441626,
+    "stop" : 1766898441807,
+    "duration" : 181
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "18e61903c9d4ed03",
+  "name" : "TC-08: Форма заказа содержит 6 тарифов",
+  "time" : {
+    "start" : 1766898668650,
+    "stop" : 1766898669254,
+    "duration" : 604
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "3fd06ac6e9e12e26",
+  "name" : "TC-09: Описание тарифа 'Глянцевый' соответствует ТЗ",
+  "time" : {
+    "start" : 1766898785837,
+    "stop" : 1766898796729,
+    "duration" : 10892
+  },
+  "status" : "skipped",
+  "severity" : "normal"
+}, {
+  "uid" : "18aee60725ddc8de",
+  "name" : "TC-07: Кнопка 'Забронировать' активна для Драйва",
+  "time" : {
+    "start" : 1766898854489,
+    "stop" : 1766898854885,
+    "duration" : 396
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "9a5d68223db990c7",
+  "name" : "TC-09: Описание тарифа 'Утешительный' соответствует ТЗ",
+  "time" : {
+    "start" : 1766898768530,
+    "stop" : 1766898779420,
+    "duration" : 10890
+  },
+  "status" : "skipped",
+  "severity" : "normal"
+}, {
+  "uid" : "4cc7e0a94434187d",
+  "name" : "TC-09: Описание тарифа 'Разговорчивый' соответствует ТЗ",
+  "time" : {
+    "start" : 1766898752739,
+    "stop" : 1766898763672,
+    "duration" : 10933
+  },
+  "status" : "skipped",
+  "severity" : "normal"
+} ]
